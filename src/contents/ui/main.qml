@@ -258,6 +258,14 @@ Item {
         return true;
     }
 
+    function hasUsableGeometry(window) {
+        // При выходе из сессии приложение убивают до того, как KWin получает
+        // корректную геометрию: окно приходит с заглушкой вроде 22x22 и пустым
+        // заголовком. Такие данные нельзя ни сохранять, ни восстанавливать.
+        return !!window && isFinite(window.width) && isFinite(window.height)
+            && window.width >= 50 && window.height >= 50;
+    }
+
     function matchCaption(a, b) {
         if (a === b) return 100;
         if (!a || !b) return 0;
@@ -404,6 +412,7 @@ Item {
         if (!client) return;
         if (client.deleted) return;
         if (!saveData) return;
+        if (!hasUsableGeometry(saveData)) return;
         if (client.rwp_restoreBlocked) return;
         if (captionScore < config.minimumCaptionMatch) return;
         if (!config.restoreWindowsWithoutCaption && (!client.caption || client.caption.trim().length == 0)) return;
@@ -1356,6 +1365,8 @@ Item {
     }
 
     function saveWindowDataWhenLastWindowClosed(client, windowData) {
+        let previousNonAlwaysSaved = windowData.saved.filter((s) => !s.rememberAlways);
+        let previousLastSession = windowData.windowCountLastSession;
         clearSavesExceptRememberAlways(client.resourceClass);
         // clearLoadingExceptRememberAlways(client.resourceClass);
         windowData.loading = [];
@@ -1365,6 +1376,7 @@ Item {
 
         var saving = windowData.closed.pop();
         var lastValidClosingTime = Date.now();
+        let added = 0;
 
         while (saving != undefined) {
             let index = windowOrder.indexOf(saving.internalId);
@@ -1375,7 +1387,7 @@ Item {
             }
 
             log('Closing - time since last: ' + (lastValidClosingTime - saving.closeTime));
-            if (lastValidClosingTime - saving.closeTime <= 1200) {
+            if (lastValidClosingTime - saving.closeTime <= 1200 && hasUsableGeometry(saving)) {
                 // Valid save
                 windowData.windowCountLastSession++;
                 windowData.saved.push(saving);
@@ -1383,9 +1395,18 @@ Item {
                     sessionRestoreSaves.push(saving);
                 }
                 lastValidClosingTime = saving.closeTime;
+                added++;
             }
 
             saving = windowData.closed.pop();
+        }
+
+        if (added == 0 && previousNonAlwaysSaved.length > 0) {
+            // Ни одно закрывшееся окно не дало пригодной геометрии (обычно это
+            // убитое при выходе из сессии приложение) - оставляем прошлое сохранение.
+            windowData.saved = windowData.saved.concat(previousNonAlwaysSaved);
+            windowData.windowCountLastSession = previousLastSession;
+            log('No usable closing geometry - keeping previous saved windows');
         }
 
         delete windowData.windowOrder;
@@ -1849,6 +1870,7 @@ Item {
         for (let i = 0; i < clients.length; i++) {
             let client = clients[i];
             if (!isValidWindow(client)) continue;
+            if (!hasUsableGeometry(client)) continue;
             let currentConfig = getCurrentConfig(client);
             if (currentConfig.blocked || currentConfig.rememberNever) continue;
 
