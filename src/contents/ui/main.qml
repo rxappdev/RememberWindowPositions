@@ -1,6 +1,7 @@
 import QtQuick
 import QtCore
 import org.kde.kwin
+import "i18n.js" as I18n
 
 Item {
     // API and guides
@@ -1431,7 +1432,7 @@ Item {
         onTriggered: () => {
             logE('disableRestorationTimer expired - blocking restoration of ALL windows');
             restoreMode = 2;
-            onScreenDisplay.show('Blocking restoration of ALL windows!', 'emblem-readonly');
+            onScreenDisplay.show(I18n.tr('Blocking restoration of ALL windows!'), 'emblem-readonly');
         }
     }
 
@@ -2201,7 +2202,7 @@ Item {
 
     ShortcutHandler {
         name: "Remember Window Positions: Show Config"
-        text: "Remember Window Positions: Show Config"
+        text: I18n.tr("Remember Window Positions: Show Config")
         sequence: "Meta+Ctrl+W"
         onActivated: {
             if (mainMenuWindow && mainMenuWindow.visible) {
@@ -2214,7 +2215,7 @@ Item {
 
     ShortcutHandler {
         name: "Remember Window Positions: Block Restore"
-        text: "Remember Window Positions: Block Restoration Toggle"
+        text: I18n.tr("Remember Window Positions: Block Restoration Toggle")
         sequence: "Meta+X"
         onActivated: {
             if (disableRestorationTimer.running) {
@@ -2223,15 +2224,15 @@ Item {
             switch (restoreMode) {
                 case 0:
                     restoreMode++;
-                    onScreenDisplay.show('Blocking restoration of NEXT window!', 'emblem-unreadable');
+                    onScreenDisplay.show(I18n.tr('Blocking restoration of NEXT window!'), 'emblem-unreadable');
                     break;
                 case 1:
                     restoreMode++;
-                    onScreenDisplay.show('Blocking restoration of ALL windows!', 'emblem-readonly');
+                    onScreenDisplay.show(I18n.tr('Blocking restoration of ALL windows!'), 'emblem-readonly');
                     break;
                 case 2:
                     restoreMode = 0;
-                    onScreenDisplay.show('Restoring ALL saved windows!', 'emblem-default');
+                    onScreenDisplay.show(I18n.tr('Restoring ALL saved windows!'), 'emblem-default');
                     break;
             }
         }

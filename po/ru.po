@@ -1,0 +1,473 @@
+# Russian translation for the settings dialog (config.ui).
+# QML strings (main.qml, MainMenu.qml) are translated in
+# src/contents/ui/i18n.js because KWin does not load package-local catalogs
+# for declarative scripts.
+msgid ""
+msgstr ""
+"Project-Id-Version: rememberwindowpositions\n"
+"Report-Msgid-Bugs-To: https://github.com/rxappdev/RememberWindowPositions/issues\n"
+"PO-Revision-Date: 2026-12-12 00:00+0000\n"
+"Last-Translator: Russian translation\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/contents/ui/config.ui
+msgid "General"
+msgstr "Общие"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">IMPORTANT</span> If you are using older hardware, have poor internet speed, or are for any other reasons experiencing issues with window restoration - please increase the <span style=\" font-weight:700;\">Restore Attempts</span> and <span style=\" font-weight:700;\">Perfect Restore Attempts</span> in the <span style=\" font-weight:700;\">Multi-Window Restore</span> tab - the default settings should be sufficient for most people with modern hardware and decent internet speeds.</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">ВАЖНО</span> Если у вас старое оборудование, медленное интернет-соединение или по другим причинам возникают проблемы с восстановлением окон, увеличьте <span style=\" font-weight:700;\">Попытки восстановления</span> и <span style=\" font-weight:700;\">Попытки идеального восстановления</span> на вкладке <span style=\" font-weight:700;\">Восстановление многооконных приложений</span>. Значений по умолчанию должно хватать большинству пользователей современного оборудования с нормальной скоростью интернета.</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">IMPORTANT</span> If you use a <span style=\" font-weight:700;\">HDD</span> as your /home drive and experience lag/stutter when closing apps/windows, please enable <span style=\" font-weight:700;\">Only save during shutdown</span> in the <span style=\" font-weight:700;\">Debug / Experimental</span> tab.</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">ВАЖНО</span> Если ваш домашний раздел (/home) находится на <span style=\" font-weight:700;\">жёстком диске (HDD)</span> и вы замечаете подтормаживания при закрытии приложений и окон, включите <span style=\" font-weight:700;\">Сохранять только при завершении работы</span> на вкладке <span style=\" font-weight:700;\">Отладка / Экспериментальные</span>.</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">IMPORTANT</span> If you use a <span style=\" font-weight:700;\">HDD</span> as your /home drive and experience lag/stutter every few seconds, please disable <span style=\" font-weight:700;\">Crash Recovery</span> in the <span style=\" font-weight:700;\">Debug / Experimental</span> tab.</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">ВАЖНО</span> Если ваш домашний раздел (/home) находится на <span style=\" font-weight:700;\">жёстком диске (HDD)</span> и вы замечаете подтормаживания каждые несколько секунд, отключите <span style=\" font-weight:700;\">Восстановление после сбоя</span> на вкладке <span style=\" font-weight:700;\">Отладка / Экспериментальные</span>.</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">IMPORTANT</span> You can block restoration of a single window, or disable restoring temporarily by toggling restoration mode (<span style=\" font-weight:700; color:#ffaa00;\">Meta+X</span>).</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">ВАЖНО</span> Вы можете заблокировать восстановление одного окна или временно отключить восстановление, переключая режим восстановления (<span style=\" font-weight:700; color:#ffaa00;\">Meta+X</span>).</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">IMPORTANT</span> You can override a single app/window configuration (such as a splash screen or a dialog) in the &quot;Per Application/Window Override&quot; (<span style=\" font-weight:700; color:#ffaa00;\">Ctrl+Meta+W</span>).</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">ВАЖНО</span> Вы можете переопределить настройки для отдельного приложения или окна (например, для заставки или диалога) в разделе «Переопределение для приложения/окна» (<span style=\" font-weight:700; color:#ffaa00;\">Ctrl+Meta+W</span>).</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" color:#ffaa00;\">WARNING</span> Window Rules might interfere with this script. If you want to use Window Rules with a certain application, please add it to Blacklist or ignore it in Per Appplication/Window Override (<span style=\" font-weight:700;\">Ctrl+Meta+W</span> by default). You can also delete your old Window Rules and use this script instead. Thank you.</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" color:#ffaa00;\">ВНИМАНИЕ</span> Правила окон могут конфликтовать с этим скриптом. Если вы хотите использовать правила окон для какого-либо приложения, добавьте его в чёрный список или исключите в разделе «Переопределение для приложения/окна» (<span style=\" font-weight:700;\">Ctrl+Meta+W</span> по умолчанию). Также можно удалить старые правила окон и вместо них использовать этот скрипт. Спасибо.</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "Application Settings"
+msgstr "Настройки приложений"
+
+#: src/contents/ui/config.ui
+msgid "Configure which applications to remember windows for. Window position, screen and stacking order will be remembered. Window size, virtual desktop, activities and minimized state will be remembered unless disabled."
+msgstr "Выберите, для каких приложений запоминать окна. Положение, экран и порядок наложения окон запоминаются всегда. Размер окна, виртуальный рабочий стол, комнаты и состояние «свёрнуто» запоминаются, если не отключены."
+
+#: src/contents/ui/config.ui
+msgid "All applications"
+msgstr "Все приложения"
+
+#: src/contents/ui/config.ui
+msgid "All multi-window applications"
+msgstr "Все многооконные приложения"
+
+#: src/contents/ui/config.ui
+msgid "All except blacklisted applications"
+msgstr "Все, кроме приложений из чёрного списка"
+
+#: src/contents/ui/config.ui
+msgid "Only whitelisted applications"
+msgstr "Только приложения из белого списка"
+
+#: src/contents/ui/config.ui
+msgid "Remember"
+msgstr "Запоминать"
+
+#: src/contents/ui/config.ui
+msgid "Restore window size - window size is not always restored by default, so it is recommended to restore it"
+msgstr "Восстанавливать размер окна — размер не всегда восстанавливается автоматически, поэтому его рекомендуется восстанавливать"
+
+#: src/contents/ui/config.ui
+msgid "Restore virtual desktop - windows will open on the virtual desktop they were closed on - disable to open all windows on current desktop"
+msgstr "Восстанавливать виртуальный рабочий стол — окна будут открываться на том рабочем столе, на котором были закрыты. Отключите, чтобы открывать все окна на текущем рабочем столе"
+
+#: src/contents/ui/config.ui
+msgid "Move to virtual desktop - automatically moves to the virtual desktop where last application was restored - only works for single window applications"
+msgstr "Переходить на виртуальный рабочий стол — автоматически переключаться на рабочий стол, где было восстановлено последнее приложение. Работает только для приложений с одним окном"
+
+#: src/contents/ui/config.ui
+msgid "Restore activities - windows will remember which activity/activities they belong to"
+msgstr "Восстанавливать комнаты — окна запомнят, к каким комнатам они относятся"
+
+#: src/contents/ui/config.ui
+msgid "Move to activity - automatically moves to the activity where last application was restored - only works for single window applications"
+msgstr "Переходить в комнату — автоматически переключаться в комнату, где было восстановлено последнее приложение. Работает только для приложений с одним окном"
+
+#: src/contents/ui/config.ui
+msgid "Restore minimized state - some windows might be minimized when the application is closed (such as browser windows) - use this setting to keep the window minimized"
+msgstr "Восстанавливать состояние «свёрнуто» — некоторые окна могут быть свёрнуты при закрытии приложения (например, окна браузера). Включите, чтобы сохранять свёрнутое состояние"
+
+#: src/contents/ui/config.ui
+msgid "Restore keep above state - applications will remember their keep above state"
+msgstr "Восстанавливать состояние «поверх других окон» — приложения запомнят, что их окна были поверх других"
+
+#: src/contents/ui/config.ui
+msgid "Restore keep below state - applications will remember their keep below state"
+msgstr "Восстанавливать состояние «позади других окон» — приложения запомнят, что их окна были позади других"
+
+#: src/contents/ui/config.ui
+msgid "Restore no titlebar and frame state - applications will remember their no titlebar and frame state"
+msgstr "Восстанавливать состояние «без заголовка и рамки» — приложения запомнят, что их окна были без заголовка и рамки"
+
+#: src/contents/ui/config.ui
+msgid "Restore windows with empty caption (window title) - If disabled, windows with empty caption will not be restored at all (left with default size and position)"
+msgstr "Восстанавливать окна с пустым заголовком — если отключено, окна с пустым заголовком не будут восстанавливаться (останутся с размером и положением по умолчанию)"
+
+#: src/contents/ui/config.ui
+msgid "Restore tile - attempts to restore the tile and quick tile when using the default system tiler. Will only restore the tile if it has not changed and is matching current position and size"
+msgstr "Восстанавливать мозаику — пытаться восстановить положение в мозаике и быстрое распахивание при использовании стандартного мозаичного менеджера. Положение восстанавливается, только если мозаика не изменилась и совпадает с текущим положением и размером"
+
+#: src/contents/ui/config.ui
+msgid "Restore resized quick tile - WARNING - This will override the saved size/position with those of the quick tile. The quick tile dimensions might change while the window is closed"
+msgstr "Восстанавливать изменённые границы при быстром распахивании — ВНИМАНИЕ — сохранённые размер и положение будут заменены параметрами быстрого распахивания. Размеры быстрого распахивания могут измениться, пока окно закрыто"
+
+#: src/contents/ui/config.ui
+msgid "Restore Mouse Tiler auto tiler status. Will remember if a window was auto tiled or not. Make sure to increase the auto tile delay in Mouse Tiler settings to enable the restoration process"
+msgstr "Восстанавливать состояние автоматической мозаики Mouse Tiler — запоминать, было ли окно автоматически размещено в мозаике Mouse Tiler. Увеличьте задержку автоматической мозаики в настройках Mouse Tiler, чтобы восстановление успевало сработать"
+
+#: src/contents/ui/config.ui
+msgid "Restore transient windows (some dialogs, popup windows and other sub-windows - recommended to keep disabled unless you need it)"
+msgstr "Восстанавливать транзиентные окна (некоторые диалоги, всплывающие окна и другие дочерние окна — рекомендуется оставить отключённым, если это не нужно)"
+
+#: src/contents/ui/config.ui
+msgid "Restore modal windows (some dialogs, popup windows and other sub-windows - recommended to keep disabled unless you need it)"
+msgstr "Восстанавливать модальные окна (некоторые диалоги, всплывающие окна и другие дочерние окна — рекомендуется оставить отключённым, если это не нужно)"
+
+#: src/contents/ui/config.ui
+msgid "Multi-monitor behavior"
+msgstr "Поведение при нескольких мониторах"
+
+#: src/contents/ui/config.ui
+msgid "This setting determines what happens when a monitor is not connected or monitors get re-arranged prior to window restoration. Depending on the setting - windows might appear outside of connected monitors or visible screen areas. A window will always try to restore on the monitor it was last connected to if possible."
+msgstr "Определяет, что происходит, если монитор отключён или мониторы были переставлены до восстановления окон. В зависимости от настройки окна могут оказаться за пределами подключённых мониторов или видимой области экрана. Окно всегда старается восстановиться на мониторе, к которому было подключено, если это возможно."
+
+#: src/contents/ui/config.ui
+msgid "Restore to"
+msgstr "Восстанавливать на"
+
+#: src/contents/ui/config.ui
+msgid "Last monitor window was on - if a monitor is disconnected, this will only restore window size and not position. (Recommended for most laptop and multi-monitor users)."
+msgstr "Последний монитор, на котором было окно — если монитор отключён, будет восстановлен только размер окна, без положения. (Рекомендуется для большинства пользователей ноутбуков и нескольких мониторов)."
+
+#: src/contents/ui/config.ui
+msgid "Last position - even if windows end up off-screen. (Recommended for users using a single monitor or a permanent configuration - faster than first option)."
+msgstr "Последнее положение — даже если окна окажутся за пределами экрана. (Рекомендуется для пользователей одного монитора или постоянной конфигурации — быстрее первого варианта)."
+
+#: src/contents/ui/config.ui
+msgid "Port the last monitor was connected to - restore window based on connection/cable such as HDMI. (Recommended for office workers with flexible work spaces)."
+msgstr "Порт, к которому был подключён последний монитор — восстанавливать окно по подключению/кабелю, например HDMI. (Рекомендуется для офисных сотрудников с гибкими рабочими местами)."
+
+#: src/contents/ui/config.ui
+msgid "Configure Single Application/Window"
+msgstr "Настройка отдельного приложения/окна"
+
+#: src/contents/ui/config.ui
+msgid "To override default settings of a single application or window, please open the configuration window through the \"<b>Remember Window Positions: Show Config</b>\" keyboard shortcut (\"<b>Ctrl+Meta+W</b>\" by default - Meta key depends on your keyboard, but on most keyboards it is the Windows key). If this keyboard shortcut does not work, please manually assign it (or any shortcut you like) in \"<b>System Settings > Keyboard > Shortcuts > Window Management > Remember Window Positions: Show Config</b>\".\n<br><br>\nWhen upgrading from an earlier version, a reboot might be required to enable the shortcut. Disabling and enabling the script might also work."
+msgstr "Чтобы переопределить настройки по умолчанию для отдельного приложения или окна, откройте окно настройки сочетанием клавиш «<b>Запоминать позиции окон: показать настройки</b>» («<b>Ctrl+Meta+W</b>» по умолчанию — клавиша Meta зависит от клавиатуры, но на большинстве клавиатур это клавиша Windows). Если это сочетание не работает, назначьте его вручную (или любое другое) в разделе «<b>Системные настройки > Клавиатура > Сочетания клавиш > Управление окнами > Запоминать позиции окон: показать настройки</b>».\n<br><br>\nПри обновлении с более ранней версии может потребоваться перезагрузка, чтобы сочетание клавиш заработало. Также может помочь отключение и повторное включение скрипта."
+
+#: src/contents/ui/config.ui
+msgid "Multi-Window Restore"
+msgstr "Восстановление многооконных приложений"
+
+#: src/contents/ui/config.ui
+msgid "Instantly Restore 100% Matching Windows"
+msgstr "Мгновенно восстанавливать окна со 100% совпадением"
+
+#: src/contents/ui/config.ui
+msgid "Will instantly restore the window properties for saved windows that 100% match caption even before all windows are loaded. All properties except for stacking order (z-index) will be restored. Once all windows are loaded, stacking order will also be restored. Will ignore numbers if enabled."
+msgstr "Мгновенно восстанавливает свойства окон, сохранённые для окон со 100% совпадением заголовка, ещё до загрузки всех окон. Восстанавливаются все свойства, кроме порядка наложения (z-индекса). После загрузки всех окон порядок наложения также восстанавливается. При включённой настройке числа в заголовках игнорируются."
+
+#: src/contents/ui/config.ui
+msgid "Default Multi-Window Restore Attempts"
+msgstr "Попытки восстановления многооконных приложений по умолчанию"
+
+#: src/contents/ui/config.ui
+msgid "An attempt to restore multi-window applications will be performed each second until the window captions match almost perfectly - after specified number of attempts is performed without a match, the windows are restored to best ability instead. This setting applies only to multi-window appplications. Decrease for quicker window restoration, but higher risk of incorrect window placement."
+msgstr "Попытка восстановить многооконные приложения выполняется каждую секунду, пока заголовки окон не совпадут почти идеально. Если за указанное число попыток совпадение не найдено, окна восстанавливаются по наилучшему совпадению. Настройка применяется только к многооконным приложениям. Уменьшите значение для более быстрого восстановления, но с большим риском неверного размещения окон."
+
+#: src/contents/ui/config.ui
+msgid "  1"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "Restore Attempts"
+msgstr "Попытки восстановления"
+
+#: src/contents/ui/config.ui
+msgid "60 "
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "Use Perfect Multi-Window Restore List"
+msgstr "Использовать список идеального восстановления многооконных приложений"
+
+#: src/contents/ui/config.ui
+msgid "This setting overrides the Default multi-window restore attempts. It is recommended to include your browsers here since browser window captions might not match until a few seconds after the browser has been opened. This is affected by many factors such as internet speed or window count, so leaving this at a higher number increases the chance that browsers are restored correctly."
+msgstr "Эта настройка заменяет число попыток восстановления многооконных приложений по умолчанию. Рекомендуется добавить сюда браузеры, так как заголовки окон браузера могут не совпадать в течение нескольких секунд после запуска. На это влияет множество факторов, например скорость интернета или количество окон, поэтому большее значение повышает шанс правильного восстановления браузеров."
+
+#: src/contents/ui/config.ui
+msgid "Perfect Restore Attempts"
+msgstr "Попытки идеального восстановления"
+
+#: src/contents/ui/config.ui
+msgid "Add browsers or other multi-window applications that are slow to set their window captions to this list, one per line. Wildcards are allowed by using the * character, such as \"*.exe\" or \"steam_*\" without the quotes. Enable \"Print Application Name To Log\" in the \"Debug\" tab to find application names."
+msgstr "Добавляйте в этот список браузеры и другие многооконные приложения, которые медленно устанавливают заголовки окон, по одному в строке. Можно использовать подстановочный знак * (например, «*.exe» или «steam_*» без кавычек). Включите «Выводить имена приложений в журнал» на вкладке «Отладка», чтобы узнать имена приложений."
+
+#: src/contents/ui/config.ui
+msgid "Session"
+msgstr "Сеанс"
+
+#: src/contents/ui/config.ui
+msgid "Session Login Restore Boost"
+msgstr "Усиление восстановления при входе в сеанс"
+
+#: src/contents/ui/config.ui
+msgid "When logging in, apps will increase the configured number of Multi-Window/Perfect Multi-Window Restore attempts by X times. This is helpful for people starting a lot of apps at once or using slower hardware. This boost applies for 2 minutes after logging in. Setting this too high might unnecessarily increase the restoration time."
+msgstr "При входе в систему количество попыток восстановления многооконных приложений и идеального восстановления увеличивается в указанное число раз. Это полезно, если вы запускаете много приложений одновременно или используете медленное оборудование. Усиление действует в течение 2 минут после входа. Слишком большое значение может неоправданно увеличить время восстановления."
+
+#: src/contents/ui/config.ui
+msgid "2"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "multiplier"
+msgstr "множитель"
+
+#: src/contents/ui/config.ui
+msgid "8"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "Block Restoration After Session Start"
+msgstr "Блокировать восстановление после начала сеанса"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" color:#ffaa00;\">WARNING</span> Windows will only restore for this many seconds after session start then stop restoring (reboot, relog or enabling the script all count as session start). You can toggle back restoration (<span style=\" font-weight:700; color:#ffaa00;\">Meta+X</span>) at any time. Window positions are still saved even if restoration is disabled, so all apps that start within the allowed session start time will be restored (you can of course disable restoration sooner (<span style=\" font-weight:700; color:#ffaa00;\">Meta+X</span>)).</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" color:#ffaa00;\">ВНИМАНИЕ</span> Окна будут восстанавливаться только указанное число секунд после начала сеанса, затем восстановление прекратится (перезагрузка, повторный вход и включение скрипта считаются началом сеанса). Вы можете в любой момент снова включить восстановление (<span style=\" font-weight:700; color:#ffaa00;\">Meta+X</span>). Позиции окон сохраняются, даже если восстановление отключено, поэтому все приложения, запущенные в разрешённое время после начала сеанса, будут восстановлены (конечно, восстановление можно отключить раньше (<span style=\" font-weight:700; color:#ffaa00;\">Meta+X</span>)).</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "15"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "seconds"
+msgstr "секунд"
+
+#: src/contents/ui/config.ui
+msgid "120"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "Session Restore Overrides"
+msgstr "Переопределения для восстановления сеанса"
+
+#: src/contents/ui/config.ui
+msgid "When enabled, apps that close within the specified time before the script shuts down (usually when logging out/shutting down) will use these settings when restoring at next session start. These settings will override both the settings from the General tab, and per app configuration. The override is active for two minutes after logging in to give plenty of time for all apps from previous session to start. Use this if you use session restore and want different behaviour compared to rest of the session."
+msgstr "Если включено, приложения, закрывшиеся за указанное время до завершения работы скрипта (обычно при выходе из системы или выключении), будут использовать эти настройки при восстановлении в начале следующего сеанса. Эти настройки заменяют как параметры с вкладки «Общие», так и настройки отдельных приложений. Переопределение действует две минуты после входа, чтобы все приложения из предыдущего сеанса успели запуститься. Используйте, если вы применяете восстановление сеанса и хотите другое поведение, чем в остальное время."
+
+#: src/contents/ui/config.ui
+msgid "Determines how long before shutdown apps will be considered as part of the closing session. Due to lack of APIs to determine if system is shutting down, a time based approach is used instead."
+msgstr "Определяет, за какое время до завершения работы приложения считаются частью закрываемого сеанса. Поскольку API для определения завершения работы системы отсутствует, используется подход, основанный на времени."
+
+#: src/contents/ui/config.ui
+msgid "Blacklist"
+msgstr "Чёрный список"
+
+#: src/contents/ui/config.ui
+msgid "Application Blacklist"
+msgstr "Чёрный список приложений"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">IMPORTANT</span> This list will only apply if &quot;Application Settings - Remember&quot; in the &quot;General&quot; settings tab is set to &quot;All except blacklisted applications&quot;.</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">ВАЖНО</span> Этот список применяется, только если для параметра «Настройки приложений — Запоминать» на вкладке «Общие» выбрано «Все, кроме приложений из чёрного списка».</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">IMPORTANT</span> You can blacklist individual windows (overrides all other settings) such as splash screens or dialogs in the &quot;Per Application/Window Configuration&quot; (<span style=\" font-weight:700; color:#ffaa00;\">Ctrl+Meta+W</span>).</p><p><a href=\"https://github.com/rxappdev/RememberWindowPositions?tab=readme-ov-file#single-window-blacklist\"><span style=\" text-decoration: underline; color:#5294e2;\">Here</span></a> you can see a step-by-step example of how to blacklist a splash screen.</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">ВАЖНО</span> Вы можете добавить отдельные окна в чёрный список (это переопределяет все остальные настройки), например заставки или диалоги, в разделе «Настройка отдельного приложения/окна» (<span style=\" font-weight:700; color:#ffaa00;\">Ctrl+Meta+W</span>).</p><p><a href=\"https://github.com/rxappdev/RememberWindowPositions?tab=readme-ov-file#single-window-blacklist\"><span style=\" text-decoration: underline; color:#5294e2;\">Здесь</span></a> приведён пошаговый пример добавления заставки в чёрный список.</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p>One application per line. Wildcards are allowed by using the * character, such as &quot;*.exe&quot; or &quot;steam_*&quot; without the quotes.</p><p>Enable &quot;Print Application Name To Log&quot; in the &quot;Debug&quot; tab to find application names.</p></body></html>"
+msgstr "<html><head/><body><p>Одно приложение в строке. Можно использовать подстановочный знак * (например, «*.exe» или «steam_*» без кавычек).</p><p>Включите «Выводить имена приложений в журнал» на вкладке «Отладка», чтобы узнать имена приложений.</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "Whitelist"
+msgstr "Белый список"
+
+#: src/contents/ui/config.ui
+msgid "Application Whitelist"
+msgstr "Белый список приложений"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">IMPORTANT</span> This list will only apply if &quot;Application Settings - Remember&quot; in the &quot;General&quot; settings tab is set to &quot;Only whitelisted applications&quot;.</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">ВАЖНО</span> Этот список применяется, только если для параметра «Настройки приложений — Запоминать» на вкладке «Общие» выбрано «Только приложения из белого списка».</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">IMPORTANT</span> You can whitelist individual windows (overrides all other settings) in the &quot;Per Application/Window Configuration&quot; (<span style=\" font-weight:700; color:#ffaa00;\">Ctrl+Meta+W</span>).</p><p><a href=\"https://github.com/rxappdev/RememberWindowPositions?tab=readme-ov-file#firefox\"><span style=\" text-decoration: underline; color:#5294e2;\">Here</span></a> you can see a step-by-step example of how to override an individual window.</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-weight:700; color:#ffaa00;\">ВАЖНО</span> Вы можете добавить отдельные окна в белый список (это переопределяет все остальные настройки) в разделе «Настройка отдельного приложения/окна» (<span style=\" font-weight:700; color:#ffaa00;\">Ctrl+Meta+W</span>).</p><p><a href=\"https://github.com/rxappdev/RememberWindowPositions?tab=readme-ov-file#firefox\"><span style=\" text-decoration: underline; color:#5294e2;\">Здесь</span></a> приведён пошаговый пример переопределения отдельного окна.</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "Debug / Experimental"
+msgstr "Отладка / Экспериментальные"
+
+#: src/contents/ui/config.ui
+msgid "Print Application Names To Log"
+msgstr "Выводить имена приложений в журнал"
+
+#: src/contents/ui/config.ui
+msgid "For ease of adding apps to the different lists, application names will be printed in the log."
+msgstr "Чтобы было проще добавлять приложения в разные списки, имена приложений будут выводиться в журнал."
+
+#: src/contents/ui/config.ui
+msgid "Print when"
+msgstr "Выводить, когда"
+
+#: src/contents/ui/config.ui
+msgid "First window for the application is opened or last window is closed"
+msgstr "Открывается первое окно приложения или закрывается последнее окно"
+
+#: src/contents/ui/config.ui
+msgid "Any window is opened or last window is closed"
+msgstr "Открывается любое окно или закрывается последнее окно"
+
+#: src/contents/ui/config.ui
+msgid "To check the log - type this in the console:"
+msgstr "Чтобы проверить журнал, введите в консоли:"
+
+#: src/contents/ui/config.ui
+msgid "Copy this command and paste it into a terminal window to list application names when they are opened."
+msgstr "Скопируйте эту команду и вставьте её в терминал, чтобы увидеть имена приложений при их открытии."
+
+#: src/contents/ui/config.ui
+msgid "journalctl -f | grep RememberWindowPositions"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "Experimental Settings"
+msgstr "Экспериментальные настройки"
+
+#: src/contents/ui/config.ui
+msgid "Ignore numbers in captions - this should be left enabled. Only disable it if it causes any unexpected issues (like if the only way to differentiate applications you use is by numbers)"
+msgstr "Игнорировать числа в заголовках — эту настройку следует оставлять включённой. Отключайте её, только если она вызывает неожиданные проблемы (например, если единственный способ различить используемые приложения — числа)"
+
+#: src/contents/ui/config.ui
+msgid "Only save during shutdown (on script closure) - enable this if you experience lag when using the script - this could be caused by using a hard disk drive (HDD) as your /home drive"
+msgstr "Сохранять только при завершении работы (при закрытии скрипта) — включите, если при использовании скрипта появляются подтормаживания. Это может быть вызвано использованием жёсткого диска (HDD) в качестве домашнего раздела (/home)"
+
+#: src/contents/ui/config.ui
+msgid "Crash Recovery"
+msgstr "Восстановление после сбоя"
+
+#: src/contents/ui/config.ui
+msgid "Periodically backups the current positions of all open windows (only if a change was detected since last backup to avoid unecessary disk writes). This is useful if the system shuts down unexpectedly for any reason (such as system crash, battery runs out, a forced shutdown using power button, etc). In such scenario, window positions will be restored from the last backup. Higher time between backups reduces disk writes but increases the risk of losing recent window changes. HDD users might experience minor lag spikes during disk writes so disable this feature or increase the time between backup attempts."
+msgstr "Периодически сохраняет текущие позиции всех открытых окон (только при обнаружении изменений с момента последнего сохранения, чтобы избежать лишних записей на диск). Полезно, если система неожиданно завершает работу (сбой, разряд батареи, принудительное выключение кнопкой питания и т. п.). В таком случае позиции окон будут восстановлены из последней резервной копии. Больший интервал между копиями уменьшает запись на диск, но повышает риск потерять недавние изменения окон. У пользователей HDD могут возникать короткие подтормаживания во время записи, поэтому отключите эту функцию или увеличьте интервал между копиями."
+
+#: src/contents/ui/config.ui
+msgid "Disable crash recovery while a full-screen application is running - this prevents crashes for World of Warcraft Forever, no other games are currently known to crash."
+msgstr "Отключать восстановление после сбоя при запущенном полноэкранном приложении — это предотвращает сбои в World of Warcraft Forever; другие игры с такой проблемой пока неизвестны."
+
+#: src/contents/ui/config.ui
+msgid "  5"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "seconds between backup attempts"
+msgstr "секунд между попытками резервного копирования"
+
+#: src/contents/ui/config.ui
+msgid "600"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "Minimum Caption Match Percentage"
+msgstr "Минимальный процент совпадения заголовка"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" color:#ffaa00;\">WARNING</span> This used to be a valid way to filter windows, but is now considered obsolete. You can still use it if you need it, but it is recommended to be left at 0 for almost everyone.</p></body></html>"
+msgstr "<html><head/><body><p><span style=\" color:#ffaa00;\">ВНИМАНИЕ</span> Раньше это был допустимый способ фильтрации окон, но теперь он считается устаревшим. Вы можете по-прежнему использовать его при необходимости, но почти всем рекомендуется оставлять значение 0.</p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "Restore only windows that reach this level of caption (window title) match percentage. If a re-opened windows caption match does not reach this level, it will not be restored at all (left with default size and position). Set to 0 to restore all windows to best ability. Some window captions contain information such as number of messages - this means the caption won't match 100%. Because of this, it is not recommended to set this value higher than 85%."
+msgstr "Восстанавливать только окна, у которых процент совпадения заголовка достигает указанного значения. Если при повторном открытии совпадение заголовка ниже этого уровня, окно не будет восстанавливаться (останется с размером и положением по умолчанию). Установите 0, чтобы восстанавливать все окна по наилучшему совпадению. Некоторые заголовки содержат информацию, например количество сообщений, поэтому заголовок не совпадёт на 100%. По этой причине не рекомендуется устанавливать значение выше 85%."
+
+#: src/contents/ui/config.ui
+msgid "  0"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "%"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "100"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "Debug Settings"
+msgstr "Настройки отладки"
+
+#: src/contents/ui/config.ui
+msgid "Intended for development or when submitting a bug/issue to give more details to the current issue. This will write a lot of data to the system log. Not recommended for every day use."
+msgstr "Предназначено для разработки или для приложения к сообщению об ошибке, чтобы предоставить больше сведений. В системный журнал будет записано много данных. Не рекомендуется для повседневного использования."
+
+#: src/contents/ui/config.ui
+msgid "Enable Debug Logs - Enable to print a lot of debug data to solve generic issues - this will spam a lot data to the logs"
+msgstr "Включить журналы отладки — выводить много отладочных данных для решения общих проблем. Это создаст большой объём записей в журналах"
+
+#: src/contents/ui/config.ui
+msgid "Monitor Logs - Enable to print saved monitor information for each window that restores - with a matching list of currently connected monitors"
+msgstr "Журнал мониторов — выводить сохранённую информацию о мониторе для каждого восстанавливаемого окна вместе со списком текущих подключённых мониторов"
+
+#: src/contents/ui/config.ui
+msgid "Other"
+msgstr "Другое"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p align=\"center\"><span style=\" font-weight:700; color:#ff0000;\">❤ &nbsp; </span>Thank you for using this script!<span style=\" font-weight:700; color:#ff0000;\"> &nbsp; ❤</span></p><p>If you enjoy it and maybe also <a href=\"https://store.kde.org/p/2334027\"><span style=\" text-decoration: underline; color:#5294e2;\">Mouse Tiler</span></a>, I would really apreciate if you could support me in one way or another.</p><p>I have by now spent around 5 months (full time, 8+ hours of work a day) developing these two scripts, and I need to feed myself, my 4 year old son, and pay rent. Sadly donations are scarce (not even covering a single months rent. I am around $5000 behind by now).</p><p>Starting February 1st 2026, I will stop adding new features to the scripts, only fixing bugs. This is because I need to do work that earns money so I do not go bankrupt. If the donations ever take off, I will continue with the script development.</p><p align=\"center\"><span style=\" font-weight:700; color:#ff0000;\">❤ &nbsp; </span>Thank you - Rafael<span style=\" font-weight:700; color:#ff0000;\"> &nbsp; ❤</span></p></body></html>"
+msgstr "<html><head/><body><p align=\"center\"><span style=\" font-weight:700; color:#ff0000;\">❤ &nbsp; </span>Спасибо за использование этого скрипта!<span style=\" font-weight:700; color:#ff0000;\"> &nbsp; ❤</span></p><p>Если он вам нравится, а также, возможно, <a href=\"https://store.kde.org/p/2334027\"><span style=\" text-decoration: underline; color:#5294e2;\">Mouse Tiler</span></a>, я буду очень признателен за любую поддержку.</p><p>К настоящему времени я потратил около 5 месяцев (полный рабочий день, более 8 часов в день) на разработку этих двух скриптов, и мне нужно кормить себя, своего четырёхлетнего сына и платить за аренду. К сожалению, пожертвования скудны (они не покрывают даже месячную аренду. Я уже примерно на $5000 в минусе).</p><p>С 1 февраля 2026 года я перестану добавлять новые функции в скрипты и буду только исправлять ошибки. Это связано с тем, что мне нужно зарабатывать деньги, чтобы не обанкротиться. Если пожертвования когда-нибудь вырастут, я продолжу разработку скриптов.</p><p align=\"center\"><span style=\" font-weight:700; color:#ff0000;\">❤ &nbsp; </span>Спасибо — Рафаэль<span style=\" font-weight:700; color:#ff0000;\"> &nbsp; ❤</span></p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p>You can support me by:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">   Donating - even a small donation goes a long way (links below)</li><li style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">   Leaving a <a href=\"https://store.kde.org/p/2324743\"><span style=\" text-decoration: underline; color:#5294e2;\">review</span></a></li><li style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">   Downloading some of my <a href=\"https://rxweb.epizy.com/\"><span style=\" text-decoration: underline; color:#5294e2;\">free games</span></a></li></ul></body></html>"
+msgstr "<html><head/><body><p>Вы можете поддержать меня:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">   Пожертвованием — даже небольшое пожертвование очень помогает (ссылки ниже)</li><li style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">   Оставив <a href=\"https://store.kde.org/p/2324743\"><span style=\" text-decoration: underline; color:#5294e2;\">отзыв</span></a></li><li style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">   Скачав некоторые из моих <a href=\"https://rxweb.epizy.com/\"><span style=\" text-decoration: underline; color:#5294e2;\">бесплатных игр</span></a></li></ul></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p><span style=\" color:#ff0000;\">To apply changes, please reboot or reload the script on the previous screen (disable - untick then click &quot;Apply&quot;, and re-enable - tick then click &quot;Apply&quot;.) (Limitation of KDE.)</span></p></body></html>"
+msgstr "<html><head/><body><p><span style=\" color:#ff0000;\">Чтобы применить изменения, перезагрузите систему или перезагрузите скрипт на предыдущем экране (отключите — снимите флажок и нажмите «Применить», затем включите — установите флажок и нажмите «Применить»). (Ограничение KDE.)</span></p></body></html>"
+
+#: src/contents/ui/config.ui
+msgid "https://discord.gg/Js6AYsnQQj"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "&nbsp;<a href=\"https://discord.gg/Js6AYsnQQj\">Discord page</a>"
+msgstr "&nbsp;<a href=\"https://discord.gg/Js6AYsnQQj\">Страница Discord</a>"
+
+#: src/contents/ui/config.ui
+msgid "https://github.com/rxappdev/RememberWindowPositions"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "<a href=\"https://github.com/rxappdev/RememberWindowPositions\">Github page</a>"
+msgstr "<a href=\"https://github.com/rxappdev/RememberWindowPositions\">Страница GitHub</a>"
+
+#: src/contents/ui/config.ui
+msgid "https://buymeacoffee.com/rxappdev"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "<a href=\"https://buymeacoffee.com/rxappdev\">Buy me a coffee</a>&nbsp;&nbsp;<b style=\"color:#FF0000\">❤</b>"
+msgstr "<a href=\"https://buymeacoffee.com/rxappdev\">Купите мне кофе</a>&nbsp;&nbsp;<b style=\"color:#FF0000\">❤</b>"
+
+#: src/contents/ui/config.ui
+msgid "https://patreon.com/rxappdev"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "<a href=\"https://patreon.com/rxappdev\">Patreon</a>&nbsp;&nbsp;<b style=\"color:#FF0000\">❤</b>"
+msgstr "<a href=\"https://patreon.com/rxappdev\">Patreon</a>&nbsp;&nbsp;<b style=\"color:#FF0000\">❤</b>"
+
+#: src/contents/ui/config.ui
+msgid "https://github.com/rxappdev/MouseTiler"
+msgstr ""
+
+#: src/contents/ui/config.ui
+msgid "<html><head/><body><p>Designed to work optimally with my <a href=\"https://github.com/rxappdev/MouseTiler\"><span style=\" text-decoration: underline; color:#007af4;\">Mouse Tiler</span></a>. Use it to effortlessly place windows, and this script to restore them.</p></body></html>"
+msgstr "<html><head/><body><p>Разработан для оптимальной работы с моим <a href=\"https://github.com/rxappdev/MouseTiler\"><span style=\" text-decoration: underline; color:#007af4;\">Mouse Tiler</span></a>. Используйте его, чтобы легко размещать окна, а этот скрипт — чтобы восстанавливать их.</p></body></html>"
+

@@ -3,6 +3,7 @@ import QtQuick.Controls
 import QtQuick.Layouts
 import org.kde.kwin
 import org.kde.kirigami as Kirigami
+import "i18n.js" as I18n
 
 ApplicationWindow {
     property var overrides: ({})
@@ -47,7 +48,7 @@ ApplicationWindow {
     height: 734
     minimumWidth: Math.min(editSaved.implicitWidth, Workspace.virtualScreenSize.width);
     minimumHeight: Math.min(editSaved.implicitHeight + header.height + 1, Workspace.virtualScreenSize.height);
-    title: "Remember Window Positions - Per Application/Window Configuration"
+    title: I18n.tr("Remember Window Positions - Per Application/Window Configuration")
     color: Kirigami.Theme.backgroundColor
     flags: Qt.FramelessWindowHint | Qt.Window | Qt.BypassWindowManagerHint
     // flags: ixX11 ? Qt.X11BypassWindowManagerHint : flags
@@ -436,7 +437,7 @@ ApplicationWindow {
             }
 
             Label {
-                text: "Remember Window Positions - Per Application/Window Configuration"
+                text: I18n.tr("Remember Window Positions - Per Application/Window Configuration")
                 anchors.centerIn: parent
             }
 
@@ -510,25 +511,25 @@ ApplicationWindow {
                     Label {
                         Layout.fillWidth: true
                         horizontalAlignment: Text.AlignHCenter
-                        text: "Instructions"
+                        text: I18n.tr("Instructions")
                         wrapMode: Text.WordWrap
                     }
 
                     Label {
                         Layout.fillWidth: true
-                        text: "<font color='#ffaa00'><b>IMPORTANT</b></font> It is highly recommended to create a good default configuration in the \"<b>System Settings > Window Management > KWin Scripts > Remember Window Positions</b>\" configuration dialog intead of relying on application/window specifiy overrides."
+                        text: I18n.tr("<font color='#ffaa00'><b>IMPORTANT</b></font> It is highly recommended to create a good default configuration in the \"<b>System Settings > Window Management > KWin Scripts > Remember Window Positions</b>\" configuration dialog intead of relying on application/window specifiy overrides.")
                         wrapMode: Text.WordWrap
                     }
 
                     Label {
                         Layout.fillWidth: true
-                        text: "<font color='#ffaa00'>WARNING</font> Using individual window overrides might increase restoration times for other windows for that application."
+                        text: I18n.tr("<font color='#ffaa00'>WARNING</font> Using individual window overrides might increase restoration times for other windows for that application.")
                         wrapMode: Text.WordWrap
                     }
 
                     Label {
                         Layout.fillWidth: true
-                        text: "You can view examples of how to configure different overrides <a href='https://github.com/rxappdev/RememberWindowPositions?tab=readme-ov-file#use'>here</a>. These are just a few examples of what you can achieve, so feel free to experiment."
+                        text: I18n.tr("You can view examples of how to configure different overrides <a href='https://github.com/rxappdev/RememberWindowPositions?tab=readme-ov-file#use'>here</a>. These are just a few examples of what you can achieve, so feel free to experiment.")
                         wrapMode: Text.WordWrap
                         onLinkActivated: Qt.openUrlExternally(link)
                     }
@@ -545,20 +546,20 @@ ApplicationWindow {
                     Label {
                         Layout.fillWidth: true
                         horizontalAlignment: Text.AlignHCenter
-                        text: "Click the \"Select Application/Window\" button then click on an open window (or open a new window) to edit its properties."
+                        text: I18n.tr("Click the \"Select Application/Window\" button then click on an open window (or open a new window) to edit its properties.")
                         wrapMode: Text.WordWrap
                     }
 
                     Button {
                         id: selectWindowButton
-                        text: "Select Application/Window"
+                        text: I18n.tr("Select Application/Window")
                         Layout.fillWidth: true
 
                         onClicked: selectWindow()
                     }
 
                     Button {
-                        text: "Edit Saved Applications and Windows"
+                        text: I18n.tr("Edit Saved Applications and Windows")
                         Layout.fillWidth: true
 
                         onClicked: editSavedAppOrWindow()
@@ -595,7 +596,7 @@ ApplicationWindow {
                         Label {
                             Layout.fillWidth: true
                             horizontalAlignment: Text.AlignHCenter
-                            text: "Select Application"
+                            text: I18n.tr("Select Application")
                         }
 
                         ScrollView {
@@ -625,7 +626,7 @@ ApplicationWindow {
 
                         Button {
                             id: deleteSavedApplicationWindows
-                            text: "Remove All Windows For Selected App From Savefile (Cannot Be Undone)"
+                            text: I18n.tr("Remove All Windows For Selected App From Savefile (Cannot Be Undone)")
                             Layout.fillWidth: true
 
                             onClicked: deleteSavedApplicationWindowsForSelected()
@@ -635,7 +636,7 @@ ApplicationWindow {
                             id: deleteApplication
                             Layout.fillWidth: true
 
-                            text: "Delete Application Override Settings"
+                            text: I18n.tr("Delete Application Override Settings")
 
                             onClicked: deleteCurrentApplication()
                         }
@@ -653,7 +654,7 @@ ApplicationWindow {
                         Label {
                             Layout.fillWidth: true
                             horizontalAlignment: Text.AlignHCenter
-                            text: "Select Window"
+                            text: I18n.tr("Select Window")
                         }
 
                         ScrollView {
@@ -682,7 +683,7 @@ ApplicationWindow {
 
                         Button {
                             id: deleteSavedWindows
-                            text: "Remove Selected Window From Savefile (Cannot Be Undone)"
+                            text: I18n.tr("Remove Selected Window From Savefile (Cannot Be Undone)")
                             Layout.fillWidth: true
 
                             onClicked: deleteSavedWindowsForSelected()
@@ -692,7 +693,7 @@ ApplicationWindow {
                             id: deleteWindow
                             Layout.fillWidth: true
 
-                            text: "Delete Window Override Settings"
+                            text: I18n.tr("Delete Window Override Settings")
 
                             onClicked: deleteCurrentWindow()
                         }
@@ -714,7 +715,7 @@ ApplicationWindow {
                         Label {
                             Layout.fillWidth: true
                             horizontalAlignment: Text.AlignHCenter
-                            text: "Current Application"
+                            text: I18n.tr("Current Application")
                         }
 
                         TextField {
@@ -731,19 +732,19 @@ ApplicationWindow {
                             CheckBox {
                                 Layout.fillWidth: true
                                 id: blacklisted
-                                text: "Blacklisted"
+                                text: I18n.tr("Blacklisted")
                             }
 
                             CheckBox {
                                 Layout.fillWidth: true
                                 id: whitelisted
-                                text: "Whitelisted"
+                                text: I18n.tr("Whitelisted")
                             }
 
                             CheckBox {
                                 Layout.fillWidth: true
                                 id: perfectMatch
-                                text: "Perfect Restore"
+                                text: I18n.tr("Perfect Restore")
                             }
                         }
                     }
@@ -759,7 +760,7 @@ ApplicationWindow {
                         Label {
                             Layout.fillWidth: true
                             horizontalAlignment: Text.AlignHCenter
-                            text: "Current Window"
+                            text: I18n.tr("Current Window")
                         }
 
                         TextField {
@@ -771,7 +772,7 @@ ApplicationWindow {
                         Label {
                             Layout.fillWidth: true
                             horizontalAlignment: Text.AlignHCenter
-                            text: "Windows with same caption might get mixed up during restoration."
+                            text: I18n.tr("Windows with same caption might get mixed up during restoration.")
                             wrapMode: Text.WordWrap
                         }
                     }
@@ -787,12 +788,12 @@ ApplicationWindow {
                         Label {
                             Layout.fillWidth: true
                             horizontalAlignment: Text.AlignHCenter
-                            text: "Override Settings"
+                            text: I18n.tr("Override Settings")
                         }
 
                         Label {
                             Layout.fillWidth: true
-                            text: "You can change the defaults in System Settings > Window Management > KWin Scripts > Remember Window Positions. Any overriden application or window will ignore blacklist, whitelist and multi-window only settings."
+                            text: I18n.tr("You can change the defaults in System Settings > Window Management > KWin Scripts > Remember Window Positions. Any overriden application or window will ignore blacklist, whitelist and multi-window only settings.")
                             wrapMode: Text.WordWrap
                         }
 
@@ -811,7 +812,7 @@ ApplicationWindow {
                                     CheckBox {
                                         Layout.alignment: Qt.AlignHCenter
                                         rightPadding: indicator.width
-                                        text: "Default"
+                                        text: I18n.tr("Default")
                                         font.bold: true
                                         tristate: true
                                         checkState: Qt.PartiallyChecked
@@ -819,61 +820,61 @@ ApplicationWindow {
                                     Label {
                                         Layout.fillWidth: true
                                         horizontalAlignment: Text.AlignHCenter
-                                        text: "Remember On"
+                                        text: I18n.tr("Remember On")
                                     }
                                     RadioButton {
-                                        text: "Close Last Window"
+                                        text: I18n.tr("Close Last Window")
                                         checked: true
                                     }
                                     RadioButton {
-                                        text: "Close Any Window"
+                                        text: I18n.tr("Close Any Window")
                                     }
                                     RadioButton {
-                                        text: "Never"
+                                        text: I18n.tr("Never")
                                     }
                                     Label {
                                         Layout.fillWidth: true
                                         horizontalAlignment: Text.AlignHCenter
-                                        text: "Properties"
+                                        text: I18n.tr("Properties")
                                     }
                                     CheckBox {
                                         id: dSize
-                                        text: "Size"
+                                        text: I18n.tr("Size")
                                         checked: defaultConfig.size
                                     }
                                     CheckBox {
                                         id: dPosition
-                                        text: "Position"
+                                        text: I18n.tr("Position")
                                         checked: true
                                     }
                                     CheckBox {
                                         id: dDesktop
-                                        text: "Desktop"
+                                        text: I18n.tr("Desktop")
                                         checked: defaultConfig.desktop
                                     }
                                     CheckBox {
                                         id: dActivity
-                                        text: "Activity"
+                                        text: I18n.tr("Activity")
                                         checked: defaultConfig.activity
                                     }
                                     CheckBox {
                                         id: dMinimized
-                                        text: "Minimized"
+                                        text: I18n.tr("Minimized")
                                         checked: defaultConfig.minimized
                                     }
                                     CheckBox {
                                         id: dKeepAbove
-                                        text: "Keep Above"
+                                        text: I18n.tr("Keep Above")
                                         checked: defaultConfig.keepAbove
                                     }
                                     CheckBox {
                                         id: dKeepBelow
-                                        text: "Keep Below"
+                                        text: I18n.tr("Keep Below")
                                         checked: defaultConfig.keepBelow
                                     }
                                     CheckBox {
                                         id: dNoBorder
-                                        text: "No Titlebar & Frame"
+                                        text: I18n.tr("No Titlebar & Frame")
                                         checked: defaultConfig.noBorder
                                     }
                                 }
@@ -890,75 +891,75 @@ ApplicationWindow {
                                         id: aOverride
                                         Layout.alignment: Qt.AlignHCenter
                                         rightPadding: indicator.width
-                                        text: "Application"
+                                        text: I18n.tr("Application")
                                         font.bold: true
                                     }
                                     Label {
                                         Layout.fillWidth: true
                                         horizontalAlignment: Text.AlignHCenter
-                                        text: "Remember On"
+                                        text: I18n.tr("Remember On")
                                         enabled: aOverride.checked
                                     }
                                     RadioButton {
                                         id: aOnClose
-                                        text: "Close Last Window"
+                                        text: I18n.tr("Close Last Window")
                                         checked: true
                                         enabled: aOverride.checked
                                     }
                                     RadioButton {
                                         id: aAlways
-                                        text: "Close Any Window"
+                                        text: I18n.tr("Close Any Window")
                                         enabled: aOverride.checked
                                     }
                                     RadioButton {
                                         id: aNever
-                                        text: "Never"
+                                        text: I18n.tr("Never")
                                         enabled: aOverride.checked
                                     }
                                     Label {
                                         Layout.fillWidth: true
                                         horizontalAlignment: Text.AlignHCenter
-                                        text: "Properties"
+                                        text: I18n.tr("Properties")
                                         enabled: aOverride.checked
                                     }
                                     CheckBox {
                                         id: aSize
-                                        text: "Size"
+                                        text: I18n.tr("Size")
                                         enabled: aOverride.checked
                                     }
                                     CheckBox {
                                         id: aPosition
-                                        text: "Position"
+                                        text: I18n.tr("Position")
                                         enabled: aOverride.checked
                                     }
                                     CheckBox {
                                         id: aDesktop
-                                        text: "Desktop"
+                                        text: I18n.tr("Desktop")
                                         enabled: aOverride.checked
                                     }
                                     CheckBox {
                                         id: aActivity
-                                        text: "Activity"
+                                        text: I18n.tr("Activity")
                                         enabled: aOverride.checked
                                     }
                                     CheckBox {
                                         id: aMinimized
-                                        text: "Minimized"
+                                        text: I18n.tr("Minimized")
                                         enabled: aOverride.checked
                                     }
                                     CheckBox {
                                         id: aKeepAbove
-                                        text: "Keep Above"
+                                        text: I18n.tr("Keep Above")
                                         enabled: aOverride.checked
                                     }
                                     CheckBox {
                                         id: aKeepBelow
-                                        text: "Keep Below"
+                                        text: I18n.tr("Keep Below")
                                         enabled: aOverride.checked
                                     }
                                     CheckBox {
                                         id: aNoBorder
-                                        text: "No Titlebar & Frame"
+                                        text: I18n.tr("No Titlebar & Frame")
                                         enabled: aOverride.checked
                                     }
                                 }
@@ -976,75 +977,75 @@ ApplicationWindow {
                                         id: wOverride
                                         Layout.alignment: Qt.AlignHCenter
                                         rightPadding: indicator.width
-                                        text: "Window"
+                                        text: I18n.tr("Window")
                                         font.bold: true
                                     }
                                     Label {
                                         Layout.fillWidth: true
                                         horizontalAlignment: Text.AlignHCenter
-                                        text: "Remember On"
+                                        text: I18n.tr("Remember On")
                                         enabled: wOverride.checked
                                     }
                                     RadioButton {
                                         id: wOnClose
-                                        text: "Close Last Window"
+                                        text: I18n.tr("Close Last Window")
                                         checked: true
                                         enabled: wOverride.checked
                                     }
                                     RadioButton {
                                         id: wAlways
-                                        text: "Close This Window"
+                                        text: I18n.tr("Close This Window")
                                         enabled: wOverride.checked
                                     }
                                     RadioButton {
                                         id: wNever
-                                        text: "Never"
+                                        text: I18n.tr("Never")
                                         enabled: wOverride.checked
                                     }
                                     Label {
                                         Layout.fillWidth: true
                                         horizontalAlignment: Text.AlignHCenter
-                                        text: "Properties"
+                                        text: I18n.tr("Properties")
                                         enabled: wOverride.checked
                                     }
                                     CheckBox {
                                         id: wSize
-                                        text: "Size"
+                                        text: I18n.tr("Size")
                                         enabled: wOverride.checked
                                     }
                                     CheckBox {
                                         id: wPosition
-                                        text: "Position"
+                                        text: I18n.tr("Position")
                                         enabled: wOverride.checked
                                     }
                                     CheckBox {
                                         id: wDesktop
-                                        text: "Desktop"
+                                        text: I18n.tr("Desktop")
                                         enabled: wOverride.checked
                                     }
                                     CheckBox {
                                         id: wActivity
-                                        text: "Activity"
+                                        text: I18n.tr("Activity")
                                         enabled: wOverride.checked
                                     }
                                     CheckBox {
                                         id: wMinimized
-                                        text: "Minimized"
+                                        text: I18n.tr("Minimized")
                                         enabled: wOverride.checked
                                     }
                                     CheckBox {
                                         id: wKeepAbove
-                                        text: "Keep Above"
+                                        text: I18n.tr("Keep Above")
                                         enabled: wOverride.checked
                                     }
                                     CheckBox {
                                         id: wKeepBelow
-                                        text: "Keep Below"
+                                        text: I18n.tr("Keep Below")
                                         enabled: wOverride.checked
                                     }
                                     CheckBox {
                                         id: wNoBorder
-                                        text: "No Titlebar & Frame"
+                                        text: I18n.tr("No Titlebar & Frame")
                                         enabled: wOverride.checked
                                     }
                                 }
@@ -1062,7 +1063,7 @@ ApplicationWindow {
 
                         Button {
                             id: selectNewWindowButton
-                            text: "Select New Application/Window"
+                            text: I18n.tr("Select New Application/Window")
                             Layout.fillWidth: true
 
                             onClicked: selectWindow()
@@ -1074,7 +1075,7 @@ ApplicationWindow {
 
                             Button {
                                 id: saveSettings
-                                text: "Save Override Settings"
+                                text: I18n.tr("Save Override Settings")
                                 Layout.fillWidth: true
 
                                 onClicked: saveEdit()
@@ -1082,7 +1083,7 @@ ApplicationWindow {
 
                             Button {
                                 id: cancelSettingEdit
-                                text: "Cancel"
+                                text: I18n.tr("Cancel")
                                 Layout.fillWidth: true
 
                                 onClicked: cancelEdit()
