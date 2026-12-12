@@ -1,6 +1,8 @@
 SCRIPT_NAME := rememberwindowpositions
 PKGFILE := $(SCRIPT_NAME).kwinscript
 SRC_DIR := src
+PO_FILES := $(wildcard po/*.po)
+MO_FILES := $(patsubst po/%.po,$(SRC_DIR)/contents/locale/%/LC_MESSAGES/$(SCRIPT_NAME).mo,$(PO_FILES))
 SESSION_WIDTH := 1920
 SESSION_HEIGHT := 1080
 SESSION_OUTPUT_COUNT := 1
@@ -9,13 +11,20 @@ SESSION_APPLICATIONS := # dolphin konsole kate
 
 .NOTPARALLEL: all
 
-.PHONY: all build install uninstall clean enable disable restart-kwin logs load unload reload remove-keybindings
+.PHONY: all build translations install uninstall clean enable disable restart-kwin logs load unload reload remove-keybindings
 
 all: install clean
 
 build: $(PKGFILE)
 
-$(PKGFILE): $(shell find $(SRC_DIR) -type f)
+translations: $(MO_FILES)
+
+$(SRC_DIR)/contents/locale/%/LC_MESSAGES/$(SCRIPT_NAME).mo: po/%.po
+	@echo "Compiling translation $< -> $@..."
+	@mkdir -p $(dir $@)
+	@msgfmt --check -o $@ $<
+
+$(PKGFILE): $(MO_FILES) $(shell find $(SRC_DIR) -type f)
 	@echo "Packaging $(SRC_DIR) into $(PKGFILE)..."
 	@zip -rq $(PKGFILE) $(SRC_DIR)
 
@@ -31,6 +40,7 @@ uninstall:
 clean:
 	@echo "Cleaning up $(PKGFILE)..."
 	@rm -f $(PKGFILE)
+	@if [ -n "$(MO_FILES)" ]; then rm -f $(MO_FILES); fi
 
 enable:
 	@echo "Enabling $(SCRIPT_NAME)..."
