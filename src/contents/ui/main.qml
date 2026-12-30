@@ -1037,6 +1037,13 @@ Item {
 
         client.closed.connect(onClosed);
 
+        client.interactiveMoveResizeStarted.connect(onUserMoveResize);
+
+        function onUserMoveResize() {
+            client.interactiveMoveResizeStarted.disconnect(onUserMoveResize);
+            client.rwp_restoreBlocked = true;
+        }
+
         function onClosed() {
             client.closed.disconnect(onClosed);
             if (client.rwp_captionListenerAdded) {
